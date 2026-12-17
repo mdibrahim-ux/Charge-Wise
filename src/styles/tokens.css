@@ -32,12 +32,12 @@
   --cw-on-warm-container: #ffe0ad;
 
   /* Neutral Tonal Surface Hierarchy — Deep Midnight */
-  --cw-background: #101522;
-  --cw-surface: #181f30;
-  --cw-surface-low: #141b2a;
-  --cw-surface-container: #202a3d;
-  --cw-surface-high: #2b3650;
-  --cw-surface-highest: #3a4865;
+  --cw-background: #1a1a1a;
+  --cw-surface: #222222;
+  --cw-surface-low: #1e1e1e;
+  --cw-surface-container: #292929;
+  --cw-surface-high: #333333;
+  --cw-surface-highest: #3d3d3d;
   --cw-inverse-surface: #f0f1ff;
   --cw-inverse-on-surface: #121522;
 
