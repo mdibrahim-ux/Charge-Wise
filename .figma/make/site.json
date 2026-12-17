@@ -1,0 +1,17 @@
+{
+  "description": "Plan electric scooter trips across Bengaluru on real roads. ChargeWise estimates range, arrival battery and charging stops for Ather, TVS, Ola and Bajaj EVs, with a safety reserve.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "ChargeWise \u2014 EV Scooter Trip Planner for Bengaluru",
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/images/photo-bengaluru-orr.webp"
+  }
+}

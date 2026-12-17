@@ -1,0 +1,108 @@
+/* ==========================================================================
+   ChargeWise Motion System — Purposeful, Material 3 Expressive Transitions
+   ========================================================================== */
+
+@keyframes cw-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cw-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cw-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes cw-sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes cw-pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.animate-fade-in {
+  animation: cw-fade-in var(--dur-standard) var(--ease-standard) both;
+}
+
+.animate-fade-up {
+  animation: cw-fade-up var(--dur-transition) var(--ease-emphasized) both;
+}
+
+.animate-scale-in {
+  animation: cw-scale-in var(--dur-standard) var(--ease-spring) both;
+}
+
+.animate-sheet-up {
+  animation: cw-sheet-up var(--dur-layout) var(--ease-emphasized) both;
+}
+
+.animate-skeleton {
+  animation: cw-pulse-soft 1.6s var(--ease-standard) infinite;
+}
+
+.motion-tactile {
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: var(--dur-micro);
+  transition-timing-function: var(--ease-standard);
+}
+
+.motion-tactile:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.motion-card {
+  transition-property: transform, box-shadow, border-color, background-color;
+  transition-duration: var(--dur-standard);
+  transition-timing-function: var(--ease-emphasized);
+}
+
+.motion-card:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .motion-card:hover,
+  .motion-tactile:active {
+    transform: none !important;
+  }
+}

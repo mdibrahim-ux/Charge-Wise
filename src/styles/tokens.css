@@ -1,0 +1,100 @@
+/* ==========================================================================
+   ChargeWise Design System — Material You / Material 3 Expressive Tokens
+   ========================================================================== */
+
+:root {
+  /* Primary — Electric Indigo */
+  --cw-primary: #4f46d8;
+  --cw-primary-hover: #4239c6;
+  --cw-primary-active: #3831a8;
+  --cw-on-primary: #ffffff;
+  --cw-primary-container: #e6e5ff;
+  --cw-primary-container-hover: #d8d6ff;
+  --cw-on-primary-container: #1b1464;
+  --cw-primary-tint: #f2f1ff;
+
+  /* Secondary — Energetic Teal */
+  --cw-secondary: #007f86;
+  --cw-secondary-hover: #006a70;
+  --cw-on-secondary: #ffffff;
+  --cw-secondary-container: #ccf3f0;
+  --cw-on-secondary-container: #00363a;
+
+  /* Tertiary — Expressive Coral */
+  --cw-tertiary: #db624b;
+  --cw-on-tertiary: #ffffff;
+  --cw-tertiary-container: #ffe1d8;
+  --cw-on-tertiary-container: #5c190d;
+
+  /* Expressive Warm Accent */
+  --cw-warm: #f3c94f;
+  --cw-warm-container: #fff2c3;
+  --cw-on-warm-container: #4f3900;
+
+  /* Neutral Tonal Surface Hierarchy (Bright Expressive Light) */
+  --cw-background: #f7f7fc;
+  --cw-surface: #ffffff;
+  --cw-surface-low: #f4f4fa;
+  --cw-surface-container: #efeff8;
+  --cw-surface-high: #e7e7f3;
+  --cw-surface-highest: #dedeed;
+  --cw-inverse-surface: #252536;
+  --cw-inverse-on-surface: #f7f7fc;
+
+  /* Text & Outlines */
+  --cw-on-surface: #1d1d2b;
+  --cw-on-surface-variant: #545568;
+  --cw-muted: #6c6d80;
+  --cw-outline: #c6c6d9;
+  --cw-outline-variant: #e3e3ef;
+
+  /* Semantic Status Tokens */
+  --cw-success: #1b8a5a;
+  --cw-success-container: #dcf6e8;
+  --cw-on-success-container: #0b462c;
+
+  --cw-warning: #c86a00;
+  --cw-warning-container: #fff0d4;
+  --cw-on-warning-container: #5e3100;
+
+  --cw-error: #cf2e3d;
+  --cw-error-container: #ffe3e6;
+  --cw-on-error-container: #6b0f19;
+
+  --cw-info: #4f46d8;
+  --cw-info-container: #e6e5ff;
+  --cw-on-info-container: #1b1464;
+
+  /* Shape Scale */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-expressive: 28px;
+  --radius-full: 9999px;
+
+  /* Elevation & Subtle Shadows */
+  --elev-1: 0 1px 2px rgb(29 29 43 / 0.04), 0 2px 6px rgb(29 29 43 / 0.04);
+  --elev-2: 0 2px 6px rgb(29 29 43 / 0.06), 0 10px 24px rgb(29 29 43 / 0.07);
+  --elev-3: 0 4px 12px rgb(29 29 43 / 0.08), 0 18px 36px rgb(29 29 43 / 0.11);
+
+  /* Motion Scale */
+  --dur-micro: 140ms;
+  --dur-standard: 220ms;
+  --dur-transition: 300ms;
+  --dur-layout: 400ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-spring: cubic-bezier(0.22, 1.08, 0.36, 1);
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-map-overlay: 1000;
+  --z-dropdown: 1100;
+  --z-sheet: 1200;
+  --z-nav: 1500;
+  --z-toast: 2500;
+  --z-skip: 3000;
+}

@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/typography.css";
+@import "./styles/motion.css";
+@import "./styles/utilities.css";
+
+@theme {
+  --font-display:
+    "Manrope", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Tailwind semantic color mappings */
+  --color-primary: var(--cw-primary);
+  --color-primary-hover: var(--cw-primary-hover);
+  --color-primary-active: var(--cw-primary-active);
+  --color-on-primary: var(--cw-on-primary);
+  --color-primary-container: var(--cw-primary-container);
+  --color-primary-container-hover: var(--cw-primary-container-hover);
+  --color-on-primary-container: var(--cw-on-primary-container);
+  --color-primary-tint: var(--cw-primary-tint);
+
+  --color-secondary: var(--cw-secondary);
+  --color-secondary-hover: var(--cw-secondary-hover);
+  --color-on-secondary: var(--cw-on-secondary);
+  --color-secondary-container: var(--cw-secondary-container);
+  --color-on-secondary-container: var(--cw-on-secondary-container);
+
+  --color-tertiary: var(--cw-tertiary);
+  --color-on-tertiary: var(--cw-on-tertiary);
+  --color-tertiary-container: var(--cw-tertiary-container);
+  --color-on-tertiary-container: var(--cw-on-tertiary-container);
+
+  --color-warm: var(--cw-warm);
+  --color-warm-container: var(--cw-warm-container);
+  --color-on-warm-container: var(--cw-on-warm-container);
+
+  --color-canvas: var(--cw-background);
+  --color-surface: var(--cw-surface);
+  --color-surface-low: var(--cw-surface-low);
+  --color-surface-container: var(--cw-surface-container);
+  --color-surface-high: var(--cw-surface-high);
+  --color-surface-highest: var(--cw-surface-highest);
+  --color-inverse-surface: var(--cw-inverse-surface);
+  --color-inverse-text: var(--cw-inverse-on-surface);
+
+  --color-ink: var(--cw-on-surface);
+  --color-ink-2: var(--cw-on-surface-variant);
+  --color-muted: var(--cw-muted);
+  --color-outline: var(--cw-outline);
+  --color-outline-variant: var(--cw-outline-variant);
+
+  --color-success: var(--cw-success);
+  --color-success-container: var(--cw-success-container);
+  --color-on-success-container: var(--cw-on-success-container);
+
+  --color-warning: var(--cw-warning);
+  --color-warning-container: var(--cw-warning-container);
+  --color-on-warning-container: var(--cw-on-warning-container);
+
+  --color-error: var(--cw-error);
+  --color-error-container: var(--cw-error-container);
+  --color-on-error-container: var(--cw-on-error-container);
+
+  --shadow-elev-1: var(--elev-1);
+  --shadow-elev-2: var(--elev-2);
+  --shadow-elev-3: var(--elev-3);
+}
+
+@layer base {
+  html {
+    background: var(--cw-background);
+    color-scheme: light;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--cw-background);
+    color: var(--cw-on-surface);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  #root {
+    overflow-x: clip;
+  }
+
+  img,
+  svg,
+  video,
+  canvas {
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background: var(--cw-primary-container);
+    color: var(--cw-on-primary-container);
+  }
+
+  :focus-visible {
+    outline: 2.5px solid var(--cw-primary);
+    outline-offset: 2px;
+  }
+
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: none;
+  }
+}

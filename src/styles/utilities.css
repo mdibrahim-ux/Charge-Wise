@@ -1,0 +1,307 @@
+/* ==========================================================================
+   ChargeWise Shared Controls, Sliders & Bold Leaflet Map Marker Styling
+   ========================================================================== */
+
+/* Tactile Material 3 Slider */
+.range-slider {
+  appearance: none;
+  background: transparent;
+  width: 100%;
+  height: 36px;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.range-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+.range-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+.range-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -9px;
+  border-radius: 9999px;
+  background: var(--cw-surface);
+  border: 2.5px solid var(--cw-primary);
+  box-shadow: 0 2px 6px rgb(29 29 43 / 0.16);
+  transition:
+    transform var(--dur-micro) var(--ease-spring),
+    box-shadow var(--dur-micro) var(--ease-standard);
+}
+
+.range-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--cw-surface);
+  border: 2.5px solid var(--cw-primary);
+  box-shadow: 0 2px 6px rgb(29 29 43 / 0.16);
+  transition:
+    transform var(--dur-micro) var(--ease-spring),
+    box-shadow var(--dur-micro) var(--ease-standard);
+}
+
+.range-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.08);
+  box-shadow:
+    0 0 0 6px rgb(79 70 216 / 0.12),
+    0 2px 6px rgb(29 29 43 / 0.18);
+}
+
+.range-slider:active::-webkit-slider-thumb {
+  transform: scale(1.14);
+  box-shadow:
+    0 0 0 9px rgb(79 70 216 / 0.16),
+    0 2px 8px rgb(29 29 43 / 0.2);
+}
+
+.range-slider-warm::-webkit-slider-thumb {
+  border-color: var(--cw-warning);
+}
+
+.range-slider-warm::-moz-range-thumb {
+  border-color: var(--cw-warning);
+}
+
+.range-slider-warm:hover::-webkit-slider-thumb {
+  box-shadow:
+    0 0 0 6px rgb(200 106 0 / 0.14),
+    0 2px 6px rgb(29 29 43 / 0.18);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(29 29 43 / 0.18) transparent;
+}
+
+/* Leaflet Map Overrides — Material 3 Expressive */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #ececf4;
+}
+
+.leaflet-container a {
+  color: var(--cw-primary);
+}
+
+.leaflet-control-attribution {
+  border-radius: 12px 0 0 0;
+  padding: 2px 10px !important;
+  font-size: 10px !important;
+  color: var(--cw-on-surface-variant) !important;
+  background: rgb(255 255 255 / 0.92) !important;
+  border-top: 1px solid var(--cw-outline-variant);
+  border-left: 1px solid var(--cw-outline-variant);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 20px;
+  border: 1px solid var(--cw-outline-variant);
+  box-shadow: var(--elev-3);
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 14px 16px;
+  font-family: var(--font-sans);
+  color: var(--cw-on-surface);
+}
+
+.leaflet-popup-tip {
+  background: #ffffff;
+}
+
+.leaflet-tooltip.cw-tip {
+  border: 1px solid var(--cw-outline-variant);
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: var(--elev-2);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cw-on-surface);
+  padding: 4px 11px;
+}
+
+.leaflet-tooltip.cw-tip::before {
+  display: none;
+}
+
+/* Bold, High-Contrast Map Markers */
+.cw-icon {
+  background: none !important;
+  border: 0 !important;
+}
+
+.cw-pick .leaflet-container,
+.cw-pick.leaflet-container {
+  cursor: crosshair !important;
+}
+
+.cw-st {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 7px rgb(29 29 43 / 0.32);
+  color: #ffffff;
+  transition:
+    transform var(--dur-micro) var(--ease-spring),
+    box-shadow var(--dur-micro) var(--ease-standard);
+}
+
+.cw-st svg {
+  width: 64%;
+  height: 64%;
+}
+
+.cw-st:hover {
+  transform: scale(1.22);
+  z-index: 20;
+}
+
+/* Compatible charger: bold Energetic Teal with white lightning bolt */
+.cw-st.compatible {
+  background: #007f86;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Unconfirmed / unverified charger: bold Amber badge with dark ? icon */
+.cw-st.unconfirmed {
+  background: #fff0d4;
+  border: 2.5px solid #c86a00;
+  color: #7a3f00;
+  box-shadow:
+    0 0 0 1.5px #ffffff,
+    0 2px 7px rgb(29 29 43 / 0.28);
+}
+
+/* Incompatible charger: bold dark-slate circle with crisp white X */
+.cw-st.incompatible {
+  background: #5b5d72;
+  border-color: #ffffff;
+  color: #ffffff;
+  opacity: 0.92;
+}
+
+/* Selected station: unmistakable Electric Indigo focus ring + elevated shadow */
+.cw-st.selected {
+  box-shadow:
+    0 0 0 3px #ffffff,
+    0 0 0 6.5px #4f46d8,
+    0 6px 16px rgb(79 70 216 / 0.45);
+  transform: scale(1.22);
+}
+
+/* Recommended charging stop: oversized bold green-teal emblem with numbered badge */
+.cw-stop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  border: 3px solid #ffffff;
+  background: #148a54;
+  color: #ffffff;
+  box-shadow:
+    0 0 0 3px rgb(20 138 84 / 0.26),
+    0 4px 12px rgb(20 138 84 / 0.45);
+  transition: transform var(--dur-micro) var(--ease-spring);
+}
+
+.cw-stop:hover {
+  transform: scale(1.1);
+}
+
+.cw-stop svg {
+  width: 19px;
+  height: 19px;
+}
+
+.cw-stop b {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 9999px;
+  background: #1d1d2b;
+  color: #ffffff;
+  font: 800 11px/20px var(--font-sans);
+  text-align: center;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgb(29 29 43 / 0.3);
+}
+
+.cw-stop.selected {
+  box-shadow:
+    0 0 0 3.5px #ffffff,
+    0 0 0 7px #4f46d8,
+    0 8px 20px rgb(79 70 216 / 0.48);
+  transform: scale(1.14);
+}
+
+.cw-endpoint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  border: 3px solid #ffffff;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgb(29 29 43 / 0.34);
+}
+
+.cw-endpoint svg {
+  width: 17px;
+  height: 17px;
+}
+
+.cw-endpoint .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: #ffffff;
+}
+
+.cw-wp {
+  display: inline-block;
+  white-space: nowrap;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1.5px solid var(--cw-outline);
+  padding: 2.5px 9px;
+  font: 700 11px var(--font-mono);
+  color: var(--cw-on-surface);
+  box-shadow: var(--elev-2);
+  transform: translate(-50%, -50%);
+}
+
+.cw-me {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background: var(--cw-primary);
+  border: 3px solid #ffffff;
+  box-shadow:
+    0 0 0 5px rgb(79 70 216 / 0.25),
+    0 2px 8px rgb(29 29 43 / 0.3);
+}
