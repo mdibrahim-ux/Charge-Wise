@@ -32,7 +32,7 @@
   border-radius: 9999px;
   background: var(--cw-surface);
   border: 2.5px solid var(--cw-primary);
-  box-shadow: 0 2px 6px rgb(29 29 43 / 0.16);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.30);
   transition:
     transform var(--dur-micro) var(--ease-spring),
     box-shadow var(--dur-micro) var(--ease-standard);
@@ -44,7 +44,7 @@
   border-radius: 9999px;
   background: var(--cw-surface);
   border: 2.5px solid var(--cw-primary);
-  box-shadow: 0 2px 6px rgb(29 29 43 / 0.16);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.30);
   transition:
     transform var(--dur-micro) var(--ease-spring),
     box-shadow var(--dur-micro) var(--ease-standard);
@@ -52,16 +52,12 @@
 
 .range-slider:hover::-webkit-slider-thumb {
   transform: scale(1.08);
-  box-shadow:
-    0 0 0 6px rgb(79 70 216 / 0.12),
-    0 2px 6px rgb(29 29 43 / 0.18);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.34);
 }
 
 .range-slider:active::-webkit-slider-thumb {
   transform: scale(1.14);
-  box-shadow:
-    0 0 0 9px rgb(79 70 216 / 0.16),
-    0 2px 8px rgb(29 29 43 / 0.2);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.40);
 }
 
 .range-slider-warm::-webkit-slider-thumb {
@@ -73,20 +69,18 @@
 }
 
 .range-slider-warm:hover::-webkit-slider-thumb {
-  box-shadow:
-    0 0 0 6px rgb(200 106 0 / 0.14),
-    0 2px 6px rgb(29 29 43 / 0.18);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.34);
 }
 
 .scrollbar-thin {
   scrollbar-width: thin;
-  scrollbar-color: rgb(29 29 43 / 0.18) transparent;
+  scrollbar-color: rgb(0 0 0 / 0.34) transparent;
 }
 
 /* Leaflet Map Overrides — Material 3 Expressive */
 .leaflet-container {
   font-family: var(--font-sans);
-  background: #ececf4;
+  background: #101522;
 }
 
 .leaflet-container a {
@@ -156,7 +150,7 @@
   height: 100%;
   border-radius: 9999px;
   border: 2.5px solid #ffffff;
-  box-shadow: 0 2px 7px rgb(29 29 43 / 0.32);
+  box-shadow: 0 2px 7px rgb(0 0 0 / 0.44);
   color: #ffffff;
   transition:
     transform var(--dur-micro) var(--ease-spring),
@@ -175,24 +169,22 @@
 
 /* Compatible charger: bold Energetic Teal with white lightning bolt */
 .cw-st.compatible {
-  background: #007f86;
+  background: #55e6a5;
   border-color: #ffffff;
   color: #ffffff;
 }
 
 /* Unconfirmed / unverified charger: bold Amber badge with dark ? icon */
 .cw-st.unconfirmed {
-  background: #fff0d4;
-  border: 2.5px solid #c86a00;
-  color: #7a3f00;
-  box-shadow:
-    0 0 0 1.5px #ffffff,
-    0 2px 7px rgb(29 29 43 / 0.28);
+  background: #503b16;
+  border: 2.5px solid #ffc857;
+  color: #ffe6a6;
+  box-shadow: 0 2px 7px rgb(0 0 0 / 0.38);
 }
 
 /* Incompatible charger: bold dark-slate circle with crisp white X */
 .cw-st.incompatible {
-  background: #5b5d72;
+  background: #59657d;
   border-color: #ffffff;
   color: #ffffff;
   opacity: 0.92;
@@ -200,10 +192,8 @@
 
 /* Selected station: unmistakable Electric Indigo focus ring + elevated shadow */
 .cw-st.selected {
-  box-shadow:
-    0 0 0 3px #ffffff,
-    0 0 0 6.5px #4f46d8,
-    0 6px 16px rgb(79 70 216 / 0.45);
+  border-color: #c7f464;
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.42);
   transform: scale(1.22);
 }
 
@@ -217,11 +207,9 @@
   height: 100%;
   border-radius: 9999px;
   border: 3px solid #ffffff;
-  background: #148a54;
+  background: #55e6a5;
   color: #ffffff;
-  box-shadow:
-    0 0 0 3px rgb(20 138 84 / 0.26),
-    0 4px 12px rgb(20 138 84 / 0.45);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.38);
   transition: transform var(--dur-micro) var(--ease-spring);
 }
 
@@ -242,19 +230,17 @@
   height: 20px;
   padding: 0 5px;
   border-radius: 9999px;
-  background: #1d1d2b;
+  background: #141927;
   color: #ffffff;
   font: 800 11px/20px var(--font-sans);
   text-align: center;
   border: 2px solid #ffffff;
-  box-shadow: 0 2px 4px rgb(29 29 43 / 0.3);
+  box-shadow: 0 2px 4px rgb(0 0 0 / 0.42);
 }
 
 .cw-stop.selected {
-  box-shadow:
-    0 0 0 3.5px #ffffff,
-    0 0 0 7px #4f46d8,
-    0 8px 20px rgb(79 70 216 / 0.48);
+  border-color: #c7f464;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.42);
   transform: scale(1.14);
 }
 
@@ -267,7 +253,7 @@
   border-radius: 9999px;
   border: 3px solid #ffffff;
   color: #ffffff;
-  box-shadow: 0 4px 12px rgb(29 29 43 / 0.34);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.46);
 }
 
 .cw-endpoint svg {
@@ -301,7 +287,5 @@
   border-radius: 9999px;
   background: var(--cw-primary);
   border: 3px solid #ffffff;
-  box-shadow:
-    0 0 0 5px rgb(79 70 216 / 0.25),
-    0 2px 8px rgb(29 29 43 / 0.3);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.42);
 }

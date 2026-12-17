@@ -3,67 +3,67 @@
    ========================================================================== */
 
 :root {
-  /* Primary — Electric Indigo */
-  --cw-primary: #4f46d8;
-  --cw-primary-hover: #4239c6;
-  --cw-primary-active: #3831a8;
-  --cw-on-primary: #ffffff;
-  --cw-primary-container: #e6e5ff;
-  --cw-primary-container-hover: #d8d6ff;
-  --cw-on-primary-container: #1b1464;
-  --cw-primary-tint: #f2f1ff;
+  /* Primary — Electric Volt */
+  --cw-primary: #d7ff00;
+  --cw-primary-hover: #e5ff4d;
+  --cw-primary-active: #b6e600;
+  --cw-on-primary: #111500;
+  --cw-primary-container: #344000;
+  --cw-primary-container-hover: #485900;
+  --cw-on-primary-container: #f1ff9e;
+  --cw-primary-tint: #202900;
 
-  /* Secondary — Energetic Teal */
-  --cw-secondary: #007f86;
-  --cw-secondary-hover: #006a70;
-  --cw-on-secondary: #ffffff;
-  --cw-secondary-container: #ccf3f0;
-  --cw-on-secondary-container: #00363a;
+  /* Secondary — Hyper Violet */
+  --cw-secondary: #8b5cff;
+  --cw-secondary-hover: #a98aff;
+  --cw-on-secondary: #180d35;
+  --cw-secondary-container: #32165f;
+  --cw-on-secondary-container: #e8d9ff;
 
-  /* Tertiary — Expressive Coral */
-  --cw-tertiary: #db624b;
-  --cw-on-tertiary: #ffffff;
-  --cw-tertiary-container: #ffe1d8;
-  --cw-on-tertiary-container: #5c190d;
+  /* Tertiary — Hot Coral */
+  --cw-tertiary: #ff3d81;
+  --cw-on-tertiary: #300817;
+  --cw-tertiary-container: #65112f;
+  --cw-on-tertiary-container: #ffd8e7;
 
-  /* Expressive Warm Accent */
-  --cw-warm: #f3c94f;
-  --cw-warm-container: #fff2c3;
-  --cw-on-warm-container: #4f3900;
+  /* Expressive Warm Accent — Punchy Amber */
+  --cw-warm: #ff8a00;
+  --cw-warm-container: #542800;
+  --cw-on-warm-container: #ffe0ad;
 
-  /* Neutral Tonal Surface Hierarchy (Bright Expressive Light) */
-  --cw-background: #f7f7fc;
-  --cw-surface: #ffffff;
-  --cw-surface-low: #f4f4fa;
-  --cw-surface-container: #efeff8;
-  --cw-surface-high: #e7e7f3;
-  --cw-surface-highest: #dedeed;
-  --cw-inverse-surface: #252536;
-  --cw-inverse-on-surface: #f7f7fc;
+  /* Neutral Tonal Surface Hierarchy — Deep Midnight */
+  --cw-background: #1a1a1a;
+  --cw-surface: #222222;
+  --cw-surface-low: #1e1e1e;
+  --cw-surface-container: #292929;
+  --cw-surface-high: #333333;
+  --cw-surface-highest: #3d3d3d;
+  --cw-inverse-surface: #f0f1ff;
+  --cw-inverse-on-surface: #121522;
 
   /* Text & Outlines */
-  --cw-on-surface: #1d1d2b;
-  --cw-on-surface-variant: #545568;
-  --cw-muted: #6c6d80;
-  --cw-outline: #c6c6d9;
-  --cw-outline-variant: #e3e3ef;
+  --cw-on-surface: #f7f8ff;
+  --cw-on-surface-variant: #cbd2e8;
+  --cw-muted: #9aa6c4;
+  --cw-outline: #687493;
+  --cw-outline-variant: #3d4965;
 
   /* Semantic Status Tokens */
-  --cw-success: #1b8a5a;
-  --cw-success-container: #dcf6e8;
-  --cw-on-success-container: #0b462c;
+  --cw-success: #00e6a8;
+  --cw-success-container: #064b3c;
+  --cw-on-success-container: #b8ffe9;
 
-  --cw-warning: #c86a00;
-  --cw-warning-container: #fff0d4;
-  --cw-on-warning-container: #5e3100;
+  --cw-warning: #ff8a00;
+  --cw-warning-container: #542800;
+  --cw-on-warning-container: #ffe0ad;
 
-  --cw-error: #cf2e3d;
-  --cw-error-container: #ffe3e6;
-  --cw-on-error-container: #6b0f19;
+  --cw-error: #ff4565;
+  --cw-error-container: #64172b;
+  --cw-on-error-container: #ffe0e7;
 
-  --cw-info: #4f46d8;
-  --cw-info-container: #e6e5ff;
-  --cw-on-info-container: #1b1464;
+  --cw-info: #00c8ff;
+  --cw-info-container: #063d59;
+  --cw-on-info-container: #c9f3ff;
 
   /* Shape Scale */
   --radius-xs: 4px;
@@ -75,9 +75,9 @@
   --radius-full: 9999px;
 
   /* Elevation & Subtle Shadows */
-  --elev-1: 0 1px 2px rgb(29 29 43 / 0.04), 0 2px 6px rgb(29 29 43 / 0.04);
-  --elev-2: 0 2px 6px rgb(29 29 43 / 0.06), 0 10px 24px rgb(29 29 43 / 0.07);
-  --elev-3: 0 4px 12px rgb(29 29 43 / 0.08), 0 18px 36px rgb(29 29 43 / 0.11);
+  --elev-1: 0 1px 2px rgb(0 0 0 / 0.22), 0 2px 6px rgb(0 0 0 / 0.18);
+  --elev-2: 0 2px 6px rgb(0 0 0 / 0.24), 0 10px 24px rgb(0 0 0 / 0.26);
+  --elev-3: 0 4px 12px rgb(0 0 0 / 0.28), 0 18px 36px rgb(0 0 0 / 0.34);
 
   /* Motion Scale */
   --dur-micro: 140ms;
