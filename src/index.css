@@ -72,7 +72,7 @@
 @layer base {
   html {
     background: var(--cw-background);
-    color-scheme: light;
+    color-scheme: dark;
     scroll-behavior: smooth;
     overflow-x: clip;
     -webkit-text-size-adjust: 100%;
