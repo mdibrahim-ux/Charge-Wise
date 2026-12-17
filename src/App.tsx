@@ -41,16 +41,25 @@ function Shell() {
   const route = useRoute();
   const { toastMsg, dismissToast } = useTrip();
   const Page = PAGES[route];
+  const isHome = route === "home";
 
   return (
-    <div className="min-h-dvh bg-canvas text-ink">
+    <div
+      className={cx(
+        "min-h-dvh",
+        isHome ? "cw-home bg-home-canvas text-home-ink" : "bg-canvas text-ink",
+      )}
+    >
       <a
         href="#main"
         onClick={(e) => {
           e.preventDefault();
           document.getElementById("main")?.focus();
         }}
-        className="sr-only z-[3000] rounded-full bg-primary px-4 py-2 text-sm font-semibold text-on-primary shadow-elev-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+        className={cx(
+          "sr-only z-[3000] rounded-full px-4 py-2 text-sm font-semibold focus:not-sr-only focus:fixed focus:top-3 focus:left-3",
+          isHome ? "bg-home-lime text-home-on-lime" : "bg-primary text-on-primary shadow-elev-2",
+        )}
       >
         Skip to content
       </a>
@@ -68,7 +77,7 @@ function Shell() {
         </Suspense>
       </main>
 
-      {route !== "plan" && <Footer />}
+      {route !== "plan" && <Footer dark={isHome} />}
 
       <div
         className="pointer-events-none fixed inset-x-0 bottom-[max(5rem,calc(4.5rem+env(safe-area-inset-bottom)))] z-[2500] flex justify-center px-4 md:bottom-6"

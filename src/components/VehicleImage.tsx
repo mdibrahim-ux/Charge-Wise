@@ -4,10 +4,11 @@ import type { Vehicle, VehiclePhoto } from "../data/vehicles";
 import { asset } from "../lib/asset";
 import { cx } from "./ui";
 
-const STAGE = "bg-surface-low";
+const STAGE_LIGHT = "bg-surface-low";
+const STAGE_DARK = "bg-home-container";
 
 /**
- * Manufacturer product image with graceful Material 3 Expressive technical fallback
+ * Manufacturer product image with graceful technical fallback
  * when local photo assets are unavailable or fail to load.
  */
 export function VehicleImage({
@@ -16,12 +17,14 @@ export function VehicleImage({
   className,
   compact,
   eager,
+  dark = false,
 }: {
   vehicle: Vehicle;
   photo?: VehiclePhoto;
   className?: string;
   compact?: boolean;
   eager?: boolean;
+  dark?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   const src = photo?.src ?? vehicle.image;
@@ -33,21 +36,38 @@ export function VehicleImage({
     return (
       <span
         className={cx(
-          "relative flex h-full w-full flex-col items-center justify-center overflow-hidden bg-surface-container text-ink-2",
+          "relative flex h-full w-full flex-col items-center justify-center overflow-hidden",
+          dark ? "bg-home-container text-home-ink-2" : "bg-surface-container text-ink-2",
           className,
         )}
         role="img"
         aria-label={`${label} electric scooter`}
       >
         {compact ? (
-          <Bike size={20} className="text-primary" aria-hidden="true" />
+          <Bike size={20} className={dark ? "text-home-lime" : "text-primary"} aria-hidden="true" />
         ) : (
-          <div className="flex flex-col items-center gap-2 px-4 text-center">
-            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-container text-on-primary-container">
+          <div className="flex flex-col items-center gap-2.5 px-4 text-center">
+            <span
+              className={cx(
+                "flex h-12 w-12 items-center justify-center rounded-2xl",
+                dark
+                  ? "bg-home-elevated text-home-lime"
+                  : "bg-primary-container text-on-primary-container",
+              )}
+            >
               <Bike size={24} aria-hidden="true" />
             </span>
-            <div className="font-display text-sm font-bold text-ink">{label}</div>
-            <span className="inline-flex items-center gap-1 rounded-full bg-surface px-2.5 py-0.5 text-[11px] font-semibold text-secondary shadow-elev-1">
+            <div
+              className={cx("font-display text-sm font-bold", dark ? "text-home-ink" : "text-ink")}
+            >
+              {label}
+            </div>
+            <span
+              className={cx(
+                "num inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold",
+                dark ? "bg-home-surface text-home-mint" : "bg-surface text-secondary shadow-elev-1",
+              )}
+            >
               <BatteryCharging size={12} aria-hidden="true" /> {vehicle.capacityKwh} kWh · ~
               {vehicle.practicalRangeKm} km
             </span>
@@ -59,7 +79,10 @@ export function VehicleImage({
 
   return (
     <span
-      className={cx("relative block h-full w-full overflow-hidden", fit === "contain" && STAGE)}
+      className={cx(
+        "relative block h-full w-full overflow-hidden",
+        fit === "contain" && (dark ? STAGE_DARK : STAGE_LIGHT),
+      )}
     >
       <img
         src={asset(src)}
@@ -70,13 +93,18 @@ export function VehicleImage({
         className={cx(
           "h-full w-full",
           fit === "contain"
-            ? cx("object-contain", compact ? "scale-[1.12]" : "p-[4%]")
+            ? cx("object-contain", compact ? "scale-[1.12]" : "p-[5%]")
             : "object-cover",
           className,
         )}
       />
       {note && !compact && (
-        <span className="absolute bottom-2.5 left-2.5 max-w-[calc(100%-20px)] truncate rounded-full bg-inverse-surface/85 px-2.5 py-0.5 text-[10.5px] font-medium text-inverse-text">
+        <span
+          className={cx(
+            "absolute bottom-2.5 left-2.5 max-w-[calc(100%-20px)] truncate rounded-full px-2.5 py-0.5 text-[10.5px] font-medium",
+            dark ? "bg-home-canvas/90 text-home-ink-2" : "bg-inverse-surface/85 text-inverse-text",
+          )}
+        >
           {note}
         </span>
       )}
@@ -110,7 +138,7 @@ export function PhotoPlate({ photo, className }: { photo: VehiclePhoto; classNam
     <span
       className={cx(
         "relative block h-full w-full overflow-hidden",
-        photo.fit === "contain" && STAGE,
+        photo.fit === "contain" && STAGE_LIGHT,
         className,
       )}
     >

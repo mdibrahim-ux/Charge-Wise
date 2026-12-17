@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./styles/tokens.css";
+@import "./styles/home-tokens.css";
 @import "./styles/typography.css";
 @import "./styles/motion.css";
 @import "./styles/utilities.css";
@@ -12,7 +13,7 @@
     sans-serif;
   --font-mono: "Roboto Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  /* Tailwind semantic color mappings */
+  /* Tailwind semantic color mappings (Light app pages) */
   --color-primary: var(--cw-primary);
   --color-primary-hover: var(--cw-primary-hover);
   --color-primary-active: var(--cw-primary-active);
@@ -63,6 +64,38 @@
   --color-error: var(--cw-error);
   --color-error-container: var(--cw-error-container);
   --color-on-error-container: var(--cw-on-error-container);
+
+  /* Homepage Neutral Charcoal & Electric Mobility Tokens */
+  --color-home-canvas: var(--home-canvas);
+  --color-home-low: var(--home-low);
+  --color-home-surface: var(--home-surface);
+  --color-home-container: var(--home-container);
+  --color-home-elevated: var(--home-elevated);
+  --color-home-highest: var(--home-highest);
+
+  --color-home-lime: var(--home-lime);
+  --color-home-lime-hover: var(--home-lime-hover);
+  --color-home-lime-active: var(--home-lime-active);
+  --color-home-on-lime: var(--home-on-lime);
+  --color-home-lime-tint: var(--home-lime-tint);
+
+  --color-home-violet: var(--home-violet);
+  --color-home-violet-tint: var(--home-violet-tint);
+  --color-home-pink: var(--home-pink);
+  --color-home-pink-tint: var(--home-pink-tint);
+  --color-home-orange: var(--home-orange);
+  --color-home-orange-tint: var(--home-orange-tint);
+  --color-home-mint: var(--home-mint);
+  --color-home-mint-tint: var(--home-mint-tint);
+  --color-home-cyan: var(--home-cyan);
+  --color-home-cyan-tint: var(--home-cyan-tint);
+
+  --color-home-ink: var(--home-ink);
+  --color-home-ink-2: var(--home-ink-2);
+  --color-home-muted: var(--home-muted);
+  --color-home-hairline: var(--home-hairline);
+  --color-home-border: var(--home-border);
+  --color-home-border-strong: var(--home-border-strong);
 
   --shadow-elev-1: var(--elev-1);
   --shadow-elev-2: var(--elev-2);

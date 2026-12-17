@@ -1,0 +1,92 @@
+/* ==========================================================================
+   ChargeWise Homepage — Neutral Charcoal & Expressive Electric Mobility Tokens
+   Scoped for the homepage experience without altering light sub-pages.
+   ========================================================================== */
+
+:root {
+  /* Neutral Charcoal Surface Hierarchy (strictly neutral, zero blue-black) */
+  --home-canvas: #1a1a1a;
+  --home-low: #1e1e1e;
+  --home-surface: #222222;
+  --home-container: #292929;
+  --home-elevated: #333333;
+  --home-highest: #3d3d3d;
+
+  /* Established ChargeWise Accent Palette */
+  --home-lime: #d7ff00;
+  --home-lime-hover: #c9ef00;
+  --home-lime-active: #b8dc00;
+  --home-on-lime: #121212;
+  --home-lime-tint: rgba(215, 255, 0, 0.12);
+
+  --home-violet: #8b5cff;
+  --home-violet-tint: rgba(139, 92, 255, 0.14);
+
+  --home-pink: #ff3d81;
+  --home-pink-tint: rgba(255, 61, 129, 0.14);
+
+  --home-orange: #ff8a00;
+  --home-orange-tint: rgba(255, 138, 0, 0.15);
+
+  --home-mint: #00e6a8;
+  --home-mint-tint: rgba(0, 230, 168, 0.13);
+
+  --home-cyan: #00c8ff;
+  --home-cyan-tint: rgba(0, 200, 255, 0.13);
+
+  /* Typography & Hairlines on Charcoal */
+  --home-ink: #f7f8ff;
+  --home-ink-2: #b9bcc9;
+  --home-muted: #868a9a;
+  --home-hairline: rgba(247, 248, 255, 0.08);
+  --home-border: rgba(247, 248, 255, 0.14);
+  --home-border-strong: rgba(247, 248, 255, 0.24);
+}
+
+/* Homepage-scoped dark selection & focus */
+.cw-home ::selection {
+  background: var(--home-lime);
+  color: var(--home-on-lime);
+}
+
+.cw-home :focus-visible {
+  outline: 2px solid var(--home-lime);
+  outline-offset: 2px;
+}
+
+/* Clean editorial display scales for the homepage */
+.home-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.9vw, 4.35rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.home-section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.95rem);
+  line-height: 1.08;
+  letter-spacing: -0.032em;
+  font-weight: 800;
+}
+
+.home-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Crisp dark map container polish for the homepage preview */
+.cw-home-map .leaflet-control-attribution {
+  background: rgba(26, 26, 26, 0.84) !important;
+  color: #b9bcc9 !important;
+  border-top-left-radius: 8px;
+}
+
+.cw-home-map .leaflet-control-attribution a {
+  color: #d7ff00 !important;
+}
