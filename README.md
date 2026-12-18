@@ -10,6 +10,35 @@ ChargeWise helps electric two-wheeler riders plan Bengaluru journeys with batter
 - **Range model and analytics:** explore battery/range estimates and ride analytics. Sample analytics are labelled as sample data and are not represented as actual rider history.
 - **Responsive interface:** desktop and mobile layouts, accessible navigation, loading and error states.
 
+
+## Machine learning model performance
+
+ChargeWise includes an **offline Random Forest regression experiment** for estimating remaining electric-scooter range. The evaluation below uses a fixed 80/20 train-test split (random seed 42) on 1,600 India-focused scooter/riding-condition scenarios.
+
+| Evaluation metric | Test result |
+| --- | ---: |
+| R² score | **0.9485** |
+| Mean Absolute Error (MAE) | **4.94 km** |
+| Root Mean Squared Error (RMSE) | **7.08 km** |
+| Training records | 1,280 |
+| Test records | 320 |
+| Random Forest trees | 160 |
+
+**Important limitation:** the scooter specifications are sourced from the listed references, but the riding-condition scenarios and `estimated_remaining_range_km` target labels are synthetically generated. These metrics measure how well the model reproduces that synthetic target, not its accuracy on real scooter journeys. The offline experiment is not, by itself, evidence that the trained model is integrated into the deployed Vercel application. Real-world trip data and field validation are required before making real-world performance claims.
+
+See [the model evaluation report](docs/ML_MODEL_PERFORMANCE.md), [training script](ml/train_model.py), and [model metrics JSON](ml/model_metrics.json).
+
+### Reproduce the experiment
+
+Download the supplied `ChargeWise_India_Electric_Scooter_Dataset.csv` and place it at `data/ChargeWise_India_Electric_Scooter_Dataset.csv`, or pass its location with `--data`.
+
+```bash
+python -m pip install -r ml/requirements.txt
+python ml/train_model.py --data data/ChargeWise_India_Electric_Scooter_Dataset.csv
+```
+
+The script reports R², MAE and RMSE, then writes the trained pipeline and a fresh metrics JSON file to `artifacts/`.
+
 ## Run locally
 
 Requirements: Node.js 22 or newer and npm.
