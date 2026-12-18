@@ -96,13 +96,17 @@ const endpointIcon = (kind: "origin" | "destination" | "depleted") =>
     }),
   );
 
-const labelIcon = (text: string) =>
-  L.divIcon({
-    className: "cw-icon",
+const labelIcon = (text: string) => {
+  // Leaflet clips marker children to the icon container. A zero-sized icon
+  // allowed the pill background to show inconsistently while clipping its text.
+  const width = Math.max(56, Math.ceil(text.length * 7 + 20));
+  return L.divIcon({
+    className: "cw-icon cw-waypoint-icon",
     html: `<span class="cw-wp">${text}</span>`,
-    iconSize: [0, 0],
-    iconAnchor: [0, 0],
+    iconSize: [width, 24],
+    iconAnchor: [width / 2, 12],
   });
+};
 
 const meIcon = cached("me-v2", () =>
   L.divIcon({
