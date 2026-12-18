@@ -269,16 +269,21 @@
 }
 
 .cw-wp {
-  display: inline-block;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
   white-space: nowrap;
   border-radius: 9999px;
   background: #ffffff;
   border: 1.5px solid var(--cw-outline);
-  padding: 2.5px 9px;
+  padding: 2px 8px;
   font: 700 11px var(--font-mono);
+  line-height: 1;
   color: var(--cw-on-surface);
   box-shadow: var(--elev-2);
-  transform: translate(-50%, -50%);
 }
 
 .cw-me {
